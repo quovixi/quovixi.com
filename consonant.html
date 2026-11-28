@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>quovixi | Consonant</title>
+        <meta name="description" content="A language-practice app I built for myself. Talk for up to two minutes a day in the language you're learning, and your own AI reviews it." />
+        <meta property="og:title" content="quovixi | Consonant" />
+        <meta property="og:description" content="A language-practice app I built for myself. Talk for up to two minutes a day in the language you're learning, and your own AI reviews it." />
+        <meta property="og:url" content="https://quovixi.com/consonant" />
+        <meta property="og:image" content="https://quovixi.com/assets/consonant.png" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+        <script src="https://kit.fontawesome.com/1cafd556b6.js" crossorigin="anonymous"></script>
+        <script defer src="https://cloud.umami.is/script.js" data-website-id="ed4a631b-0d49-40eb-9928-b5fe989705d7"></script>
+        <link href="styles.css?v=paper7" rel="stylesheet">
+        <link href="consonant.css?v=1" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+        <link rel="manifest" href="/site.webmanifest">
+    </head>
+    <body class="dark">
+        <a href="/index" class="back-to-projects">&larr; Back to projects</a>
+
+        <h1>Consonant</h1>
+        <div class="lead">
+            <p>A language-practice app I built for myself. Talk for up to two minutes a day in the language you're learning, and your own AI reviews it.</p>
+        </div>
+
+        <section class="shot" aria-label="Consonant's sign-in page">
+            <div class="shot-window">
+                <div class="shot-chrome" aria-hidden="true"><span></span><span></span><span></span><p>consonant.quovixi.com</p></div>
+                <img src="assets/consonant/signin.png" width="1280" height="820" alt="Consonant's sign-in page: Get better at another language in two minutes a day, a week of voiceprints with five days done, and a box for your email">
+            </div>
+            <p class="shot-caption">Consonant is invite-only for now. <a href="https://consonant.quovixi.com/help" target="_blank" data-umami-event="Consonant help">How Consonant works <i class="fa-solid fa-arrow-up-right-from-square fa-2xs"></i></a></p>
+        </section>
+
+        <h2>How it works</h2>
+        <ol class="steps">
+            <li>
+                <h3>Say it</h3>
+                <p>Record up to two minutes of yourself talking in Spanish, French or German. There's a topic each day if you're stuck for something to say.</p>
+            </li>
+            <li>
+                <h3>Read it back</h3>
+                <p><a href="https://github.com/openai/whisper" target="_blank" data-umami-event="Whisper">Whisper</a> writes down what you said, on your own device. You can fix anything it mishears.</p>
+            </li>
+            <li>
+                <h3>Get your review</h3>
+                <p>Your own AI points out what to work on. Consonant keeps the list until you've mastered each thing.</p>
+            </li>
+        </ol>
+
+        <h2>Highlights</h2>
+        <div class="points">
+            <div class="point">
+                <span class="point-mark" aria-hidden="true"><i class="fa-solid fa-microphone"></i></span>
+                <h3>Your audio stays on your device</h3>
+                <p>Transcription runs in your browser, so only the transcript reaches the server. Your recording stays on your device for 7 days for listening back, then it's deleted.</p>
+            </div>
+            <div class="point">
+                <span class="point-mark" aria-hidden="true"><i class="fa-solid fa-key"></i></span>
+                <h3>Bring your own AI</h3>
+                <p>You connect your own key from Anthropic, OpenAI, Google or OpenRouter, and it stays in your browser. A year of daily reviews costs about $5.</p>
+            </div>
+            <div class="point">
+                <span class="point-mark" aria-hidden="true"><i class="fa-solid fa-circle-check"></i></span>
+                <h3>Track your progress</h3>
+                <p>A thing is mastered once you've used it correctly in three recordings in a row. Slip again and it goes back on your list.</p>
+            </div>
+            <div class="point">
+                <span class="point-mark" aria-hidden="true"><i class="fa-solid fa-highlighter"></i></span>
+                <h3>Your own words, marked up</h3>
+                <p>Your review shows what you said with each mistake underlined and numbered, and the things you got right marked too. Each one links to its place on your list.</p>
+            </div>
+        </div>
+
+        <div class="built">
+            <h2>How I built it</h2>
+            <p>Consonant is one Go binary and one SQLite database running on <a href="https://carlosframework.com/" target="_blank" data-umami-event="CARLOS">CARLOS</a>. I built it with Claude Code, with a second model reviewing every change before it goes live.</p>
+            <p><a href="https://vicky.pika.page/posts/the-app-that-costs-basically-nothing-to-run" target="_blank" data-umami-event="Consonant blog post">Read how it costs basically nothing to run <i class="fa-solid fa-arrow-up-right-from-square fa-2xs"></i></a></p>
+            <div class="meta">
+                <span>Go</span>
+                <span>SQLite</span>
+                <span>CARLOS</span>
+                <span>Whisper</span>
+                <span>Claude Code</span>
+            </div>
+        </div>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                document.getElementById('year').textContent = new Date().getFullYear();
+            });
+        </script>
+        <footer class="footer mt-4 mb-4 divider-footer">
+          <p><i class="fa-regular fa-copyright fa-xs"></i> Vicky Carmichael, <span id="year"></span></p>
+          <div>
+              <a href="https://quovixi.com"><i class="fa-solid fa-link"></i></a>
+              <a href="https://www.linkedin.com/in/vickycarmichael/" target="_blank" data-umami-event="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="https://github.com/quovixi" target="_blank" data-umami-event="GitHub"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </footer>
+    </body>
+</html>
