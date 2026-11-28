@@ -12,9 +12,17 @@ This project started life as my submission for CS50's Homepage problem set, to t
 
 My bigger projects (such as [rankly](https://rankly.quovixi.com), [LinkedInspo](https://linkedinspo.quovixi.com) and [RSVPcalc](https://rsvpcalc.quovixi.com)) live on their own subdomains, but the following projects live on quovixi.com directly:
 
+### [/consonant](https://quovixi.com/consonant)
+
+An overview of Consonant, the language-practice app I built for myself on CARLOS with Claude: record up to two minutes a day, Whisper transcribes it on your device, and your own AI reviews it. The app itself lives at [consonant.quovixi.com](https://consonant.quovixi.com) and is invite-only. The screenshots in `assets/consonant/` and the thumbnail are of its public sign-in page.
+
 ### [/serum](https://quovixi.com/serum)
 
 An overview of Serum, the CRM and sales playbook I built for Tito on CARLOS with Claude, with a playable demo. The demo in `serum-demo/` runs entirely in the browser: it uses Serum's own stylesheet and markup, filled with made-up prospects (`data.js`), and a small script (`app.js`) handles ticking steps, moving stages and adding notes and to-dos in memory. A reload resets it.
+
+### [/voice](https://quovixi.com/voice)
+
+Twenty rules for guiding AI to write better user-facing copy, each with a before and after, and `downloads/VOICE.md` to use in other projects. The page builds itself from two Markdown files, so its words are edited there, not in the HTML: `downloads/VOICE.md` holds the rules (and is the download), and `voice-page.md` holds the heading, intro and closing. `voice.js` reads both; its format rules are at the top of the file. The tab title, link-preview text and a fallback heading stay in `voice.html`.
 
 ### [/resume](https://quovixi.com/resume)
 
