@@ -67,7 +67,7 @@ Rules marked **Translation** matter most in a product that is translated, or wil
     - Before: "Your changes travel to the live page, and the email lands within a minute."
     - After: "Your changes show on the live page, and the email is sent within a minute."
 
-14. **No punchy prose.** Product text isn't an advert. No triplets for rhythm, no verbless fragments as headlines, no closing one-liners, no reversals for effect. 
+14. **No punchy prose.** Product text isn't an advert. No triplets for rhythm, no verbless fragments as headlines, no closing one-liners, no reversals for effect.
     - Before: "Name it, price it, cap it."
     - After: "Give the ticket type a name, a price and a limit."
 
