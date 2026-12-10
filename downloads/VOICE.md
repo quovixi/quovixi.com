@@ -75,27 +75,31 @@ Rules marked **Translation** matter most in a product that is translated, or wil
     - Before: "Simply drag your file onto the page."
     - After: "Drag your file onto the page."
 
+16. **Present tense for what's always true, "will" for what hasn't happened yet.** When something only happens after the reader does something, start with "if" or "when" and use "will" or "won't". One "will" in a sentence is usually enough.
+    - Before: "Hide the date and the link goes too."
+    - After: "If you hide the date, the link will be hidden too."
+
 ## Use the reader's words
 
-16. **Leave out the words you build with.** Avoid: rail, canvas, modal, component, instance, payload. Say what the reader sees. Developer docs are the exception, since those are their words too.
+17. **Leave out the words you build with.** Avoid: rail, canvas, modal, component, instance, payload. Say what the reader sees. Developer docs are the exception, since those are their words too.
     - Before: "A rail of every screen, a live preview canvas, and an inspector."
     - After: "A list of every screen, a live preview, and a panel to edit each part."
 
-17. **One idea gets one set of words, everywhere.** Check what the product already calls something before inventing a new word.
+18. **One idea gets one set of words, everywhere.** Check what the product already calls something before inventing a new word.
     **Translation:** One English word for one idea gives translators one word to match. Two near-synonyms get translated two different ways.
     - Before: "Remove attendee" on one screen, "Delete guest" on another
     - After: "Remove attendee" on both
 
-18. **Headings are signposts.** Name what's in the section, not the mood of it.
+19. **Headings are signposts.** Name what's in the section, not the mood of it.
     - Before: "Changing their mind"
     - After: "Cancelling and refunds"
 
-19. **Never assign a gender to a person.** Rewrite so the gender never comes up. Use the impersonal, the present tense, or a plain noun. A bracketed "(a)" or a slash reads as form-filling. Give a person a role rather than making them it.
+20. **Never assign a gender to a person.** Rewrite so the gender never comes up. Use the impersonal, the present tense, or a plain noun. A bracketed "(a)" or a slash reads as form-filling. Give a person a role rather than making them it.
     **Translation:** English hides this, because "you paid" has no gender. Many languages have to choose, and translations quietly choose male.
     - Before: "You're an owner."
     - After: "You have the owner role."
 
-20. **Don't build a sentence around a name the user typed.** A name someone gave their own thing (a plan, a ticket type, a list) can be anything, so a sentence has to guess its grammar. Refer to the kind of thing, and show the name on its own, as a label or a heading. A proper name, like an event's, can sit in a sentence.
+21. **Don't build a sentence around a name the user typed.** A name someone gave their own thing (a plan, a ticket type, a list) can be anything, so a sentence has to guess its grammar. Refer to the kind of thing, and show the name on its own, as a label or a heading. A proper name, like an event's, can sit in a sentence.
     **Translation:** It already reads wrong in English, and most languages also need the name's gender or case.
     - Before: "Register for a VIP"
     - After: "Ticket type: VIP" as a label, then "Register for this ticket type"

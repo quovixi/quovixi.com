@@ -1,6 +1,6 @@
 # Writing for _human users_
 
-Twenty rules for guiding AI to write better user-facing copy for software UI, help docs and changelogs.
+Twenty-one rules for guiding AI to write better user-facing copy for software UI, help docs and changelogs.
 
 ## Download box
 
