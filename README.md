@@ -22,7 +22,7 @@ An overview of Serum, the CRM and sales playbook I built for Tito on CARLOS with
 
 ### [/voice](https://quovixi.com/voice)
 
-Twenty-one rules for guiding AI to write better user-facing copy, each with a before and after, and `downloads/VOICE.md` to use in other projects. The page builds itself from two Markdown files, so its words are edited there, not in the HTML: `downloads/VOICE.md` holds the rules (and is the download), and `voice-page.md` holds the heading, intro and closing. `voice.js` reads both; its format rules are at the top of the file. The tab title, link-preview text and a fallback heading stay in `voice.html`.
+Eighteen rules for guiding AI to write better user-facing copy, each with a before and after, and `downloads/VOICE.md` to use in other projects. The page builds itself from two Markdown files, so its words are edited there, not in the HTML: `downloads/VOICE.md` holds the rules (and is the download), and `voice-page.md` holds the heading, intro and closing. `voice.js` reads both; its format rules are at the top of the file. The tab title, link-preview text and a fallback heading stay in `voice.html`.
 
 ### [/resume](https://quovixi.com/resume)
 
